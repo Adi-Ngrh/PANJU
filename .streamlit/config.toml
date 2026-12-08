@@ -1,0 +1,14 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+# Sembunyikan tombol Deploy dan menu khusus pengembang Streamlit.
+toolbarMode = "viewer"
+
+[theme]
+base = "dark"
+# Sama dengan warna nama PANJU (panju/tampilan.py WARNA["hijau"]).
+primaryColor = "#97C459"
+backgroundColor = "#1E1E1C"
+secondaryBackgroundColor = "#272724"
+textColor = "#ECEBE6"

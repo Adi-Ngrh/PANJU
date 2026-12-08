@@ -1,0 +1,11 @@
+streamlit
+earthengine-api
+geopy
+folium
+streamlit-folium
+# Sudah ikut terinstal bersama streamlit, tetapi dipakai langsung di kode PANJU:
+pandas
+altair
+pydeck
+requests
+pillow
